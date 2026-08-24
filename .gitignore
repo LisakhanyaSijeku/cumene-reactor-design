@@ -1,0 +1,15 @@
+# Original coursework / simulation source files
+data/*.fsd
+data/*.xlsx
+
+# Original submitted reports
+docs/*.pdf
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
