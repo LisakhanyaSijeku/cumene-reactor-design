@@ -287,7 +287,3 @@ Generated figures are saved in the `figures/` directory.
 ## Key Takeaways
 
 This project demonstrates the integration of **chemical engineering fundamentals with computational analysis and process simulation**.
-
-Rather than selecting a reactor configuration directly, the design was developed progressively by using thermodynamic analysis, kinetic behaviour, Python-based screening, detailed process simulation, sensitivity studies, and equipment-design constraints to guide engineering decisions.
-
-The project also illustrates an important distinction between a theoretically feasible design and a practically preferable one: although the preliminary adiabatic calculation indicated that a single stage could achieve the conversion target, its small temperature margin justified investigating staged operation and interstage cooling before completing the detailed reactor design.
